@@ -152,7 +152,69 @@ html, body{
 }
 
 </style>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" /></head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<style id="euroderma-nova1-branco-dourado-classico">
+/* Nova 1 — Branco & dourado clássico (aprovada por Marcus em 2026-12-21)
+   Mantém o estilo do tema atual: fundo claro, cards brancos e dourado.
+   Paleta: fundo #ffffff, painel #faf7f0, texto #1c1c1c, acento #a67c1a,
+   CTA em degradê #f5d878 -> #c9a84c, selo #faf1da, linha #d9b860. */
+:root{
+  --ed-nova1-bg:#ffffff; --ed-nova1-panel:#faf7f0; --ed-nova1-fg:#1c1c1c;
+  --ed-nova1-accent:#a67c1a; --ed-nova1-muted:#666666; --ed-nova1-gold:#c9a84c;
+  --ed-nova1-gold-light:#f5d878; --ed-nova1-badge:#faf1da; --ed-nova1-line:#d9b860;
+  --ed-nova1-card-border:#e8e8e8; --ed-nova1-cta-fg:#3d2e0a;
+}
+html,body{background-color:var(--ed-nova1-bg)!important;color:var(--ed-nova1-fg)}
+/* Fundo decorativo fixo do topo sai para o branco da Nova 1; imagens de conteúdo não mudam */
+.elementor-75 .elementor-element.elementor-element-6b93b2e1::after{background-image:none!important;background-color:var(--ed-nova1-bg)}
+/* Seções claras alternando branco e painel bege leve */
+.elementor-element-1ce2f637,.elementor-element-8c5dc93,.elementor-element-3765f2df,
+.elementor-element-55914270,.elementor-element-696c15a,.elementor-element-4fa8557,
+.elementor-element-7cc731e9{background-color:var(--ed-nova1-bg)!important;background-image:none!important}
+.elementor-element-38cb8b4d,.elementor-element-274e6b2c,.elementor-element-3b5305a,
+.elementor-element-6d6d6f4d{background-color:var(--ed-nova1-panel)!important;background-image:none!important}
+.elementor-element-1ce2f637{border-bottom:1px solid var(--ed-nova1-line)}
+/* Faixas em degradê viram o degradê dourado da Nova 1, com texto marrom */
+.elementor-element-28efffe6,.elementor-element-79fe598,.elementor-element-27322958{
+  background-image:linear-gradient(135deg,var(--ed-nova1-gold-light),var(--ed-nova1-gold))!important;
+  background-color:var(--ed-nova1-gold)!important}
+.elementor-element-28efffe6 :is(h1,h2,h3,h4,p,li,span,a),
+.elementor-element-79fe598 :is(h1,h2,h3,h4,p,li,span,a),
+.elementor-element-27322958 :is(h1,h2,h3,h4,p,li,span,a){color:var(--ed-nova1-cta-fg)!important}
+/* Títulos e texto */
+.elementor-heading-title,.heading-title,.title{color:var(--ed-nova1-fg)}
+.animated-text,.style-color{color:var(--ed-nova1-accent)!important}
+.elementor-widget-text-editor,.elementor-widget-text-editor p{color:var(--ed-nova1-muted)}
+a{color:var(--ed-nova1-accent)}
+/* CTAs em degradê dourado */
+.elementor-button,.elementor-button-link{
+  background-image:linear-gradient(90deg,var(--ed-nova1-gold-light),var(--ed-nova1-gold))!important;
+  background-color:var(--ed-nova1-gold)!important;color:var(--ed-nova1-cta-fg)!important;
+  border:1px solid var(--ed-nova1-line)!important}
+.elementor-button:hover,.elementor-button-link:hover{
+  background-image:linear-gradient(90deg,var(--ed-nova1-gold),var(--ed-nova1-accent))!important;
+  color:#ffffff!important}
+.elementor-button .elementor-button-text,.elementor-button i{color:inherit!important}
+/* Cards, selos, ícones e divisores no padrão atual da Nova 1 */
+.ed-card{background:#ffffff!important;border:1px solid var(--ed-nova1-card-border)!important}
+.ed-card::before{background:linear-gradient(90deg,var(--ed-nova1-gold-light),var(--ed-nova1-gold),var(--ed-nova1-accent))!important}
+.ed-icon-ring{background:linear-gradient(145deg,var(--ed-nova1-gold-light),var(--ed-nova1-gold),var(--ed-nova1-accent))!important}
+.ed-ing-name{color:var(--ed-nova1-fg)!important}
+.ed-ing-desc{color:var(--ed-nova1-muted)!important}
+.ed-divider{background:linear-gradient(90deg,var(--ed-nova1-gold-light),var(--ed-nova1-accent))!important}
+.ed-anvisa-seal{background:var(--ed-nova1-badge)!important;border:1px solid var(--ed-nova1-line)!important}
+.ed-anvisa-seal .ed-ico{background:#ffffff!important}
+.ed-anvisa-seal strong{color:var(--ed-nova1-cta-fg)!important}
+.ed-anvisa-seal small{color:var(--ed-nova1-accent)!important}
+.elementor-icon-list-icon i,.elementor-icon i{color:var(--ed-nova1-accent)}
+.elementor-divider-separator{border-color:var(--ed-nova1-line)!important}
+.elementor-shape-fill{fill:var(--ed-nova1-panel)}
+/* Rodapé claro */
+.elementor-element-6d6d6f4d :is(h1,h2,h3,h4){color:var(--ed-nova1-fg)!important}
+.elementor-element-6d6d6f4d :is(p,li,span){color:var(--ed-nova1-muted)}
+.elementor-element-6d6d6f4d a{color:var(--ed-nova1-accent)}
+</style>
+</head>
 <body class="home wp-singular page-template page-template-elementor_canvas page page-id-75 wp-embed-responsive wp-theme-hello-elementor jkit-color-scheme hello-elementor-default elementor-default elementor-template-canvas elementor-kit-8 elementor-page elementor-page-75">
 			<div data-elementor-type="wp-page" data-elementor-id="75" class="elementor elementor-75" data-elementor-post-type="page">
 				<div class="elementor-element elementor-element-1ce2f637 e-flex e-con-boxed e-con e-parent" data-id="1ce2f637" data-element_type="container" data-e-type="container">
