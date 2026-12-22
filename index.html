@@ -16,7 +16,6 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel='stylesheet' id='font-awesome-4-shim-css' href='https://euroderma.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=4.4.1' media='all' />
 <link rel='stylesheet' id='jkit-elements-main-css' href='https://euroderma.com.br/wp-content/plugins/jeg-elementor-kit/assets/css/elements/main.css?ver=3.3.4' media='all' />
 <link rel='stylesheet' id='jkit-elements-global-css' href='https://euroderma.com.br/wp-content/uploads/jeg-elementor-kit/jeg-elementor-kit-global.css?ver=3.3.4' media='all' />
-<link rel='stylesheet' id='jkit-icons-css' href='https://euroderma.com.br/wp-content/plugins/jeg-elementor-kit/assets/fonts/jkiticon/jkiticon.css?ver=3.3.4' media='all' />
 <style id="wp-emoji-styles-inline-css">
 
 	img.wp-smiley, img.emoji {
@@ -69,9 +68,9 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel='stylesheet' id='elementor-gf-albertsans-css' href='https://fonts.googleapis.com/css?family=Albert+Sans:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
 <link rel='stylesheet' id='elementor-gf-italiana-css' href='https://fonts.googleapis.com/css?family=Italiana:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
 <link rel='stylesheet' id='elementor-gf-syne-css' href='https://fonts.googleapis.com/css?family=Syne:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
-<link rel='stylesheet' id='elementor-icons-jkiticon-css' href='https://euroderma.com.br/wp-content/plugins/jeg-elementor-kit/assets/fonts/jkiticon/jkiticon.css?ver=3.3.4' media='all' />
 <script id="font-awesome-4-shim-js" src="https://euroderma.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.4.1"></script>
 <script id="jquery-core-js" src="https://euroderma.com.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script>window.jQuery&&(jQuery.migrateMute=true);</script>
 <script id="jquery-migrate-js" src="https://euroderma.com.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
 <link rel="https://api.w.org/" href="https://euroderma.com.br/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://euroderma.com.br/wp-json/wp/v2/pages/75" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://euroderma.com.br/xmlrpc.php?rsd" />
 <meta name="generator" content="WordPress 7.1.5" />
@@ -213,6 +212,27 @@ a{color:var(--ed-nova1-accent)}
 .elementor-element-6d6d6f4d :is(h1,h2,h3,h4){color:var(--ed-nova1-fg)!important}
 .elementor-element-6d6d6f4d :is(p,li,span){color:var(--ed-nova1-muted)}
 .elementor-element-6d6d6f4d a{color:var(--ed-nova1-accent)}
+</style>
+
+<style id="euroderma-icones-locais">
+/* Substitui a fonte de ícones externa (bloqueada por CORS fora do euroderma.com.br)
+   por glifos locais nos mesmos ícones usados na página. */
+.jki{font-style:normal;font-family:inherit;line-height:1;display:inline-block}
+.jki::before{display:inline-block}
+.jki-star-solid::before{content:"\2605"}
+.jki-plus-solid::before{content:"+"}
+.jki-minus-solid::before{content:"\2212"}
+.jki-quote-right-solid::before{content:"\275D"}
+.jki-instagram-1-light::before{content:"\25CE"}
+.jki-pills-solid::before{content:"\1F48A"}
+.jki-diploma-light::before{content:"\1F393"}
+.jki-medicine-light::before{content:"\271A"}
+.jki-save-money-light::before{content:"\1F4B0"}
+.jki-clock-light::before{content:"\25F7"}
+.jki-support-light::before{content:"\1F3A7"}
+.jki-pen-light::before{content:"\270E"}
+.jki-left-arrow-light::before{content:"\2190"}
+.jki-right-arrow-light::before{content:"\2192"}
 </style>
 </head>
 <body class="home wp-singular page-template page-template-elementor_canvas page page-id-75 wp-embed-responsive wp-theme-hello-elementor jkit-color-scheme hello-elementor-default elementor-default elementor-template-canvas elementor-kit-8 elementor-page elementor-page-75">
@@ -1140,7 +1160,7 @@ a{color:var(--ed-nova1-accent)}
   function shuffle(a){var b=a.slice();for(var i=b.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=b[i];b[i]=b[j];b[j]=t;}return b;}
   function next(pool,list,u){if(!pool.length){shuffle(list).forEach(function(x){pool.push(x);});}var v=pool.pop();if(v===u&&pool.length){pool.unshift(v);v=pool.pop();}return v;}
 
-  fetch("https://ipapi.co/json/").then(function(r){return r.json();}).then(function(d){if(d.city)cidadeIP=d.city;}).catch(function(){});
+  /* cidade por IP desativada: sem chamada externa */
 
   document.getElementById('sp-root').innerHTML =
     '<div id="sp-wrap"><div id="sp-card" class="sp-hide">'
